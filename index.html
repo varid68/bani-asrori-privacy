@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kebijakan Privasi aplikasi Android Bani Asrori, termasuk data silsilah, kontak, notifikasi, dan diagnostik."
+    />
+    <title>Kebijakan Privasi — Bani Asrori</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, sans-serif;
+        background: #faf7f2;
+        color: #1d2a24;
+        line-height: 1.65;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      main {
+        max-width: 48rem;
+        margin-inline: auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+      header {
+        padding: clamp(1.25rem, 4vw, 2.25rem);
+        border-radius: 1rem;
+        background: #e3efe9;
+      }
+      h1,
+      h2 {
+        color: #22503f;
+        line-height: 1.25;
+      }
+      h1 {
+        margin: 0.25rem 0 0.75rem;
+        font-size: clamp(2rem, 6vw, 2.75rem);
+      }
+      h2 {
+        margin: 2rem 0 0.6rem;
+        font-size: 1.3rem;
+      }
+      p {
+        margin-block: 0 0.85rem;
+      }
+      ul {
+        padding-inline-start: 1.4rem;
+      }
+      li + li {
+        margin-top: 0.5rem;
+      }
+      a {
+        color: #22503f;
+        text-underline-offset: 0.18em;
+        overflow-wrap: anywhere;
+      }
+      a:focus-visible {
+        outline: 2px solid #22503f;
+        outline-offset: 3px;
+      }
+      .app-name {
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+      }
+      .date {
+        margin-bottom: 0;
+        color: #52675b;
+        font-size: 0.9rem;
+      }
+      .notice {
+        padding: 0.9rem 1rem;
+        border-inline-start: 4px solid #2f6d5b;
+        background: #edf4ee;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="app-name">Bani Asrori</p>
+        <h1>Kebijakan Privasi</h1>
+        <p>
+          Kebijakan ini menjelaskan cara aplikasi Android Bani Asrori menangani
+          data pengguna, perangkat, dan anggota keluarga yang tercatat dalam
+          silsilah.
+        </p>
+        <p class="date">
+          Terakhir diperbarui:
+          <time datetime="2026-11-27">27 November 2026</time>
+        </p>
+      </header>
+
+      <section aria-labelledby="aplikasi">
+        <h2 id="aplikasi">1. Tentang aplikasi</h2>
+        <p>
+          Bani Asrori (<code>com.silsilah</code>) adalah aplikasi baca-saja
+          untuk menelusuri silsilah keluarga H. Asrori dan Hj. Sukaenah.
+          Pengguna tidak perlu membuat akun atau masuk untuk menggunakan
+          aplikasi. Catatan silsilah dikelola oleh pengurus keluarga.
+        </p>
+      </section>
+
+      <section aria-labelledby="silsilah">
+        <h2 id="silsilah">2. Catatan silsilah dan nomor telepon</h2>
+        <ul>
+          <li>
+            <strong>Data keluarga.</strong> Catatan dapat memuat nama, generasi,
+            cabang keluarga, hubungan yang tercatat dalam sumber, dan domisili
+            bila tersedia. Data ini digunakan untuk menampilkan pohon, mencari
+            anggota, dan menghitung jalur kekerabatan.
+          </li>
+          <li>
+            <strong>Penggunaan offline.</strong> Salinan data silsilah
+            disertakan dalam aplikasi agar bisa digunakan tanpa internet.
+            Pencarian, pengecekan hubungan, dan riwayat pilihan diproses di
+            perangkat. Saat Anda memilih <strong>Muat ulang data</strong>,
+            aplikasi mengambil dan menyimpan salinan terbaru dari server.
+          </li>
+          <li>
+            <strong>Nomor telepon.</strong> Nomor disimpan terpisah di server
+            dan tidak ikut dalam salinan offline atau data pohon. Saat detail
+            anggota dibuka, aplikasi dapat mengirim ID anggota ke server untuk
+            memeriksa apakah nomor boleh ditampilkan. Nomor hanya ditampilkan
+            jika catatan anggota ditandai boleh dibagikan; secara bawaan nomor
+            tidak dibagikan. Aplikasi tidak membaca buku kontak perangkat.
+          </li>
+        </ul>
+        <p class="notice">
+          Aplikasi tidak memiliki login pengguna. Data silsilah dalam salinan
+          offline dapat dilihat oleh orang yang memperoleh aplikasi. Nomor yang
+          sudah diizinkan untuk dibagikan juga dapat dilihat oleh pengguna
+          aplikasi yang membuka detail terkait.
+        </p>
+      </section>
+
+      <section aria-labelledby="perangkat">
+        <h2 id="perangkat">3. Notifikasi, statistik, dan diagnostik</h2>
+        <ul>
+          <li>
+            <strong>Firebase Cloud Messaging (Google).</strong> Ketika
+            notifikasi diizinkan, layanan menerima token instalasi untuk
+            mengirim pemberitahuan umum terkait keluarga atau aplikasi.
+            Notifikasi dapat dinonaktifkan melalui
+            <strong>Profil → Notifikasi</strong> atau pengaturan perangkat.
+          </li>
+          <li>
+            <strong>Firebase Analytics (Google).</strong> Statistik penggunaan
+            aktif secara otomatis untuk memahami pemakaian dan kualitas
+            aplikasi. Data dapat mencakup pengenal instalasi, sesi, layar yang
+            dibuka, informasi perangkat, versi aplikasi, dan perkiraan wilayah.
+            Aplikasi tidak mengirim nama anggota, kata pencarian, atau isi
+            silsilah sebagai parameter Analytics. Pengumpulan ID iklan dan
+            personalisasi iklan dinonaktifkan dalam konfigurasi aplikasi.
+          </li>
+          <li>
+            <strong>Sentry.</strong> Layanan ini membantu menemukan crash dan
+            gangguan aplikasi. Laporan dapat memuat informasi perangkat, versi
+            aplikasi, log, alamat IP, dan konteks kejadian. Fitur
+            <em>Session Replay</em> diaktifkan untuk sebagian sesi dan dapat
+            menyertakan rekaman tampilan serta interaksi aplikasi untuk membantu
+            mendiagnosis masalah.
+          </li>
+        </ul>
+        <p>
+          Lihat
+          <a href="https://firebase.google.com/support/privacy?hl=id"
+            >informasi privasi Firebase</a
+          >
+          dan <a href="https://sentry.io/privacy/">kebijakan privasi Sentry</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="penerima">
+        <h2 id="penerima">4. Siapa yang menerima data</h2>
+        <p>
+          Pengurus keluarga dan penyedia hosting server serta basis data
+          mengolah catatan yang diperlukan untuk menjalankan aplikasi. Google
+          Firebase menerima data notifikasi dan statistik sesuai fungsi
+          masing-masing. Sentry menerima data diagnostik seperti dijelaskan di
+          atas. Aplikasi tidak menampilkan iklan dan tidak menggunakan data ini
+          untuk menargetkan iklan.
+        </p>
+        <p>
+          Jika Anda menekan WhatsApp atau Telepon dari detail anggota, perangkat
+          membuka aplikasi yang Anda pilih dan meneruskan nomor yang sudah
+          ditampilkan. Layanan tujuan menangani tindakan selanjutnya berdasarkan
+          kebijakannya sendiri. Tombol <strong>Bagikan aplikasi</strong> hanya
+          meneruskan tautan Google Play, bukan catatan keluarga atau nomor
+          telepon.
+        </p>
+      </section>
+
+      <section aria-labelledby="penyimpanan">
+        <h2 id="penyimpanan">5. Perlindungan dan masa simpan data</h2>
+        <p>
+          Aplikasi rilis menggunakan HTTPS saat meminta data dari server.
+          Perubahan pada arsip keluarga dilakukan oleh pengurus, bukan oleh
+          pengguna aplikasi. Pemisahan nomor telepon dari salinan offline tidak
+          mencegah orang yang sudah melihat nomor tersebut untuk menyalin atau
+          menyimpannya.
+        </p>
+        <ul>
+          <li>
+            <strong>Di perangkat:</strong> salinan silsilah dan riwayat
+            pencarian disimpan untuk pemakaian berikutnya. Anda dapat menghapus
+            riwayat pencarian biasa dari tab <strong>Anggota</strong>. Untuk
+            menghapus semua data lokal aplikasi, gunakan
+            <strong>Hapus penyimpanan</strong> di pengaturan Android atau copot
+            pemasangan. Menghapus data dari perangkat tidak menghapus catatan di
+            server.
+          </li>
+          <li>
+            <strong>Di server:</strong> data keluarga disimpan selama diperlukan
+            untuk pengelolaan arsip. Nomor yang izinnya dicabut tidak lagi
+            ditampilkan dari server; Anda juga dapat meminta pengurus menghapus
+            nomor dari arsip.
+          </li>
+          <li>
+            <strong>Layanan teknis:</strong> penyimpanan token notifikasi,
+            statistik, dan diagnostik mengikuti kebutuhan fungsi tersebut serta
+            pengaturan retensi penyedia layanan yang digunakan.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="kontak">
+        <h2 id="kontak">6. Koreksi, pencabutan izin, dan penghapusan</h2>
+        <p>
+          Jika data Anda atau anggota keluarga yang Anda wakili tercatat, Anda
+          dapat menghubungi pengelola untuk meminta koreksi, pencabutan izin
+          berbagi nomor, atau penghapusan data. Aplikasi tidak memiliki akun
+          pengguna yang perlu dihapus.
+        </p>
+        <p>
+          Sebutkan nama anggota dan jenis permintaan agar catatan dapat
+          ditemukan. Jangan mengirim kata sandi, dokumen identitas, atau nomor
+          telepon lengkap pada pesan pertama. Pengelola dapat meminta informasi
+          tambahan untuk memastikan permintaan diajukan oleh pihak yang berhak.
+        </p>
+        <p>
+          Perubahan arsip akan terlihat setelah data terbaru dimuat atau versi
+          aplikasi dengan salinan yang sudah diperbarui dipasang. Pengelola
+          tidak dapat menarik salinan yang telah diunduh atau disimpan orang
+          lain.
+        </p>
+        <!-- Ganti kedua placeholder berikut sebelum halaman dipublikasikan. -->
+        <p><strong>Pengembang:</strong> Farid Labs</p>
+        <p>
+          <strong>Kontak privasi:</strong>
+          <a href="mailto:EMAIL_PRIVASI">varid68@gmail.com</a>
+        </p>
+      </section>
+
+      <section aria-labelledby="perubahan">
+        <h2 id="perubahan">7. Perubahan kebijakan</h2>
+        <p>
+          Jika cara aplikasi menangani data berubah, kebijakan pada halaman ini
+          akan diperbarui. Tanggal revisi tercantum di bagian atas halaman.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
